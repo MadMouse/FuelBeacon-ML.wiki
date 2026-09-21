@@ -1,4 +1,4 @@
-Using google.generativeai package [model_name="gemini-1.5-flash"]
+Using google.generativeai package [model_name="gemini-3.6-flash"]
 - Should output json of form
 {
   "station_name": "Shell", 
@@ -19,5 +19,5 @@ Using google.generativeai package [model_name="gemini-1.5-flash"]
 #Unsure if station_name will actually be possible in majority of images and if its worth removing, guess if photo is taken after the purchase elsewhere will be useful as metadata will not be accurate
 - Removed total_amount
 <img width="785" height="590" alt="Screenshot 2026-09-21 at 10 15 38" src="https://github.com/user-attachments/assets/41a97596-1343-4914-ab1e-099f519bceaa" />
-Box around path name for image to be analysed
+- Box around path name for image to be analysed
 
