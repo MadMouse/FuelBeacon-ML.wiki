@@ -1,3 +1,11 @@
+Government Codes
+- E10 = Standard Unleaded
+- E5 = Super Unleaded
+- B7S = Standard Diesel
+- B7P = Premium Diesel
+- B10 = B10 Diesel
+- HVO = HVO Renewable Diesel
+
 Shell
 - E10 = FuelSave Unleaded
 - E5 = V-Power Unleaded
