@@ -8,6 +8,10 @@
 |Cheapest fuel otw|N|N|Y||
 |Save favourites|N|Y*, limited|Y*, limited||
 |Problem reporting|Y|Y|Y||
+|Option to get updates|N|Y|Y|switch toggle on/off|
+|Option to change email/password|N|Y|N||
+|Profile info|N|tells you the email used|just says "signed in with apple"|Android logged in with google account, IOS logged in with apple account|
+|UI|images are taken from android UI|<img width="1080" height="2376" alt="Android" src="https://github.com/user-attachments/assets/727a4ccd-b412-406e-8bb0-080093578138" />|<img width="3072" height="4096" alt="IOS" src="https://github.com/user-attachments/assets/f58915c8-8cc8-4432-8c3d-3f081a678045" />|inconsistencies between the symbols used|
 |Price reporting|N|N|Y||
 |Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|N||
 |Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - has touch response but nothing opens |Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - not actually interactive, no touch response||
