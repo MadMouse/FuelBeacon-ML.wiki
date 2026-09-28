@@ -4,11 +4,12 @@
 |Journey price and planning|N||Y*|
 |Options to open route in maps|N||Y|
 |Split cost option|N||Y|
+|Distance to station|N||Y|
 |Cheapest fuel otw|N||Y|
 |Save favourites|N||Y*|
 |Problem reporting|Y||Y|
 |Price reporting|N||Y|
-|Ease the use|N*||N|
+|Ease of use|N*||N|
 |Automated vehicle search|N||N|
 |Vehicle reg|N||Y*|
 |Add vehicle manually|N||Y*|
