@@ -1,6 +1,6 @@
 ||Website|Android - version 2.0.1|IOS - version 4.0.0||
 |---|---|---|---|---|
-|Live prices|N|Y, once a week|Y, once a week||
+|Live prices|N|Y, once a week|Y, once a week|IOS shows one more station, 13, than Android, 12, when given the same radius, 3 miles, not sure if this is to do with location permissions given to the app|
 |Journey price and planning|N|Y*, limited to one a month without subscriptions - e.g The plough to Woking £1.14|Y*, limited to one a month without subscription - e.g The plough to Woking £0.95|Android and IOS give different routes for a journey between the same locations, Android says 4 miles, IOS says 4.5 miles, both give estimated travel time and both are different|
 |Options to open route in maps|N|Y|Y||
 |Split cost option|N|Y, before information|Y, after information||
@@ -12,8 +12,8 @@
 |Option to change email/password|N|Y|N||
 |Profile info|N|tells you the email used|just says "signed in with apple"|Android logged in with google account, IOS logged in with apple account|
 |UI|images are taken from android UI|<img width="46" height="203" alt="Screenshot 2026-09-28 at 11 03 07" src="https://github.com/user-attachments/assets/86c22fbe-f2cf-44a5-b485-d0a6b03c5cb2" />|<img width="65" height="178" alt="Screenshot 2026-09-28 at 11 02 56" src="https://github.com/user-attachments/assets/135f8e84-3afc-4e86-8871-eac79b943f86" />|inconsistencies between the symbols used|
-|Price reporting|N|N|Y||
-|Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|N||
+|Price reporting|N|N|Y|takes you to government website|
+|Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|Y, bit confusing but works||
 |Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - has touch response but nothing opens |Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - not actually interactive, no touch response||
 |Automated vehicle search|N|Y, also finds fuel type and mpg|N||
 |Choose fuel type|N|Y, automatically finds it when doing reg search but may have the same issue if manually putting in details|Y*, does not check if is the correct fuel type for car make/model||
