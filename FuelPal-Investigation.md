@@ -7,7 +7,7 @@
 |Distance to station|N|Y|Y||
 |Cheapest fuel otw|N|N|Y||
 |Save favourites|N|Y*, limited|Y*, limited||
-|Problem reporting|Y|Y|Y|gives you an email|
+|Problem reporting|Y|Y|Y|takes you to the section of the website that gives you an email, not a form submission|
 |Option to get updates|N|Y|Y|switch toggle on/off|
 |Option to change email/password|N|Y|N||
 |Profile info|N|tells you the email used|just says "signed in with apple"|Android logged in with google account, IOS logged in with apple account|
