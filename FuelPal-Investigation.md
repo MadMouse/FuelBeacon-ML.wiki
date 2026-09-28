@@ -5,8 +5,8 @@
 |Options to open route in maps|N||Y|
 |Split cost option|N||Y|
 |Cheapest fuel otw|N||Y|
-|Save favourites|N|||
-|Problem reporting|Y|||
+|Save favourites|N||Y*|
+|Problem reporting|Y||Y|
 |Price reporting|N||Y|
 |Ease the use|N*||N|
 |Automated vehicle search|N||N|
