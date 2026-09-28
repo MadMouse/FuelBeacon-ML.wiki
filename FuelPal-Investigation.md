@@ -1,20 +1,21 @@
 ||Website|Android|IOS|
 |---|---|---|---|
-|Live prices|N||Y|
-|Journey price and planning|N||Y*, just kinda sucks to try to use, it does work though|
-|Options to open route in maps|N||Y|
-|Split cost option|N||Y|
-|Distance to station|N||Y|
-|Cheapest fuel otw|N||Y|
-|Save favourites|N||Y*, limited|
-|Problem reporting|Y||Y|
-|Price reporting|N||Y|
-|Ease of use|N*||N|
-|Automated vehicle search|N||N|
-|Choose fuel type|N||Y*, does not check if is the correct fuel type for car make/model|
-|Vehicle reg|N||N*, would not let submit|
-|Add vehicle manually|N||Y*, dont think that it validates the make and model together, just accepts the information|
-|Free version details|||unlimited station searches, 1 route plan, 2 saved stations, 1 saved vehicle, 1 saved route, no plan return route, no route updates, no tank and trip costs, ads|
-|Subscription price|N||yearly access £1.25 per month, monthly £1.99|
-|Subscription details|||unlimited searches, planned routes, stations, vehicles, saved routes, plan return routes, route updates, tank and trip costs and no ads|
-|Other|N||can only select one default fuel, option to sort stations by distance or price, can set radius preference, option to select max price, can choose brand, can search by fuel type and distance, possible copy-write?|
+|Live prices|N|Y, once a week|Y, once a week|
+|Journey price and planning|N|Y|Y*, kinda sucks to try to use, it does work though but you can only use once a month without subscription|
+|Options to open route in maps|N|Y|Y|
+|Split cost option|N|Y, before information|Y, but after putting in all other information|
+|Distance to station|N|Y|Y|
+|Cheapest fuel otw|N|N|Y|
+|Save favourites|N|Y*, limited|Y*, limited|
+|Problem reporting|Y|Y|Y|
+|Price reporting|N|N|Y|
+|Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|N|
+|Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, was also a declutter your trunk one? has since disapeared from the options|Y*, pump-perfect planning, wallet-friendly routes, share costs - not actually interactive|
+|Automated vehicle search|N|Y, also finds fuel type and mpg|N|
+|Choose fuel type|N|Y, automatically finds it when doing reg search but may have the same issue if manually putting in details|Y*, does not check if is the correct fuel type for car make/model|
+|Vehicle reg|N|Y, actually works|N*, would not let submit|
+|Add vehicle manually|N|Y*, does not validate car make and model together|Y*, don't think that it validates the make and model together, just accepts the information|
+|Free version details|N|unlimited station searches, 1 journey per month, 2 saved stations, 1 saved vehicle, 1 saved journey, ads|unlimited station searches, 1 route plan, 2 saved stations, 1 saved vehicle, 1 saved route, no plan return route, no route updates, no tank and trip costs, ads|
+|Subscription price|N|yearly access £1.25 per month, monthly £1.99|yearly access £1.25 per month, monthly £1.99|
+|Subscription details|N|unlimited searches, planned routes, stations, vehicles, saved routes, and no ads|unlimited searches, planned routes, stations, vehicles, saved routes, plan return routes, route updates, tank and trip costs and no ads|
+|Other|N|can only select one default fuel, option to sort stations by distance or price, can set preference radius, can set maximum price, can choose brand, can search by fuel type and distance, trademark infringement - using other companies logos|can only select one default fuel, option to sort stations by distance or price, can set radius preference, option to select max price, can choose brand, can search by fuel type and distance, trademark infringement - using other companies logos|
