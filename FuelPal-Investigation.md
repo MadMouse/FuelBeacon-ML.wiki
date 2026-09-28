@@ -3,7 +3,7 @@
 |Live prices|N|Y, once a week|Y, once a week||
 |Journey price and planning|N|Y*, limited to one a month without subscriptions - e.g The plough to Woking £1.14|Y*, limited to one a month without subscription - e.g The plough to Woking £0.95|Android and IOS give different routes for a journey between the same locations, Android says 4 miles, IOS says 4.5 miles, both give estimated travel time and both are different|
 |Options to open route in maps|N|Y|Y||
-|Split cost option|N|Y, before information|Y, but after putting in all other information||
+|Split cost option|N|Y, before information|Y, after information||
 |Distance to station|N|Y|Y||
 |Cheapest fuel otw|N|N|Y||
 |Save favourites|N|Y*, limited|Y*, limited||
