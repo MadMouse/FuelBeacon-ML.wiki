@@ -10,7 +10,7 @@
 |Problem reporting|Y|Y|Y|
 |Price reporting|N|N|Y|
 |Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|N|
-|Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, was also a declutter your trunk one? has since disapeared from the options|Y*, pump-perfect planning, wallet-friendly routes, share costs - not actually interactive|
+|Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - has touch response but nothing opens |Y*, pump-perfect planning, wallet-friendly routes, share costs - not actually interactive|
 |Automated vehicle search|N|Y, also finds fuel type and mpg|N|
 |Choose fuel type|N|Y, automatically finds it when doing reg search but may have the same issue if manually putting in details|Y*, does not check if is the correct fuel type for car make/model|
 |Vehicle reg|N|Y, actually works|N*, would not let submit|
