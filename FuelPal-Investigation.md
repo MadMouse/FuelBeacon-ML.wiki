@@ -1,21 +1,21 @@
-||Website|Android - version 2.0.1|IOS - version 4.0.0|
-|---|---|---|---|
-|Live prices|N|Y, once a week|Y, once a week|
-|Journey price and planning|N|Y|Y*, kinda sucks to try to use, it does work though but you can only use once a month without subscription|
-|Options to open route in maps|N|Y|Y|
-|Split cost option|N|Y, before information|Y, but after putting in all other information|
-|Distance to station|N|Y|Y|
-|Cheapest fuel otw|N|N|Y|
-|Save favourites|N|Y*, limited|Y*, limited|
-|Problem reporting|Y|Y|Y|
-|Price reporting|N|N|Y|
-|Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|N|
-|Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - has touch response but nothing opens |Y*, pump-perfect planning, wallet-friendly routes, share costs - not actually interactive|
-|Automated vehicle search|N|Y, also finds fuel type and mpg|N|
-|Choose fuel type|N|Y, automatically finds it when doing reg search but may have the same issue if manually putting in details|Y*, does not check if is the correct fuel type for car make/model|
-|Vehicle reg|N|Y, actually works|N*, would not let submit|
-|Add vehicle manually|N|Y*, does not validate car make and model together|Y*, don't think that it validates the make and model together, just accepts the information|
-|Free version details|N|unlimited station searches, 1 journey per month, 2 saved stations, 1 saved vehicle, 1 saved journey, ads|unlimited station searches, 1 route plan, 2 saved stations, 1 saved vehicle, 1 saved route, no plan return route, no route updates, no tank and trip costs, ads|
-|Subscription price|N|yearly access £1.25 per month, monthly £1.99|yearly access £1.25 per month, monthly £1.99|
-|Subscription details|N|unlimited searches, planned routes, stations, vehicles, saved routes, and no ads|unlimited searches, planned routes, stations, vehicles, saved routes, plan return routes, route updates, tank and trip costs and no ads|
-|Other|N|can only select one default fuel, option to sort stations by distance or price, can set preference radius, can set maximum price, can choose brand, can search by fuel type and distance, trademark infringement - using other companies logos|can only select one default fuel, option to sort stations by distance or price, can set radius preference, option to select max price, can choose brand, can search by fuel type and distance, trademark infringement - using other companies logos|
+||Website|Android - version 2.0.1|IOS - version 4.0.0||
+|---|---|---|---|---|
+|Live prices|N|Y, once a week|Y, once a week||
+|Journey price and planning|N|Y*, limited to one a month without subscriptions - e.g The plough to Woking £1.14|Y*, limited to one a month without subscription - e.g The plough to Woking £0.95|Android and IOS give different routes for a journey between the same locations, Android says 4 miles, IOS says 4.5 miles, both give estimated travel time and both are different|
+|Options to open route in maps|N|Y|Y||
+|Split cost option|N|Y, before information|Y, but after putting in all other information||
+|Distance to station|N|Y|Y||
+|Cheapest fuel otw|N|N|Y||
+|Save favourites|N|Y*, limited|Y*, limited||
+|Problem reporting|Y|Y|Y||
+|Price reporting|N|N|Y||
+|Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|N||
+|Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - has touch response but nothing opens |Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - not actually interactive, no touch response||
+|Automated vehicle search|N|Y, also finds fuel type and mpg|N||
+|Choose fuel type|N|Y, automatically finds it when doing reg search but may have the same issue if manually putting in details|Y*, does not check if is the correct fuel type for car make/model||
+|Vehicle reg|N|Y, actually works|N*, would not let submit||
+|Add vehicle manually|N|Y*, does not validate car make and model together|Y*, don't think that it validates the make and model together, just accepts the information||
+|Free version details|N|unlimited station searches, 1 journey per month, 2 saved stations, 1 saved vehicle, 1 saved journey, ads|unlimited station searches, 1 route plan, 2 saved stations, 1 saved vehicle, 1 saved route, no plan return route, no route updates, no tank and trip costs, ads||
+|Subscription price|N|yearly access £1.25 per month, monthly £1.99|yearly access £1.25 per month, monthly £1.99||
+|Subscription details|N|unlimited searches, planned routes, stations, vehicles, saved routes, and no ads|unlimited searches, planned routes, stations, vehicles, saved routes, plan return routes, route updates, tank and trip costs and no ads||
+|Other|N|can only select one default fuel, option to sort stations by distance or price, can set preference radius, can set maximum price, can choose brand, can search by fuel type and distance, trademark infringement - using other companies logos|can only select one default fuel, option to sort stations by distance or price, can set radius preference, option to select max price, can choose brand, can search by fuel type and distance, trademark infringement - using other companies logos||
