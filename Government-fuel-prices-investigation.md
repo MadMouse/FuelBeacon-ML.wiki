@@ -28,7 +28,7 @@ Guidance - Access the latest fuel prices and forecourt data via API or email
 What you need to submit non-conformance report - can submit anonymously (http://fuel-finder.service.gov.uk/motorist/price-report/complaint-type)
 - Forecourt name and address/postcode
 - Date/time the issue was noticed
-- What is wrong - e.g proces, facilities, opening times, accessibility, location details, temporary closures
+- What is wrong - e.g prices, facilities, opening times, accessibility, location details, temporary closures
 - Where you saw the information
 - Photo/screenshot - e.g receipt, pump, signage, app
 - - What happens next - the Competition Markets Authority [CMA] may take enforcement action if forecourt persistently fail to report on time, or inaccurate data
