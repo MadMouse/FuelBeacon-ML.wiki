@@ -1,4 +1,4 @@
-||Website|Android|IOS|
+||Website|Android - version 2.0.1|IOS - version 4.0.0|
 |---|---|---|---|
 |Live prices|N|Y, once a week|Y, once a week|
 |Journey price and planning|N|Y|Y*, kinda sucks to try to use, it does work though but you can only use once a month without subscription|
