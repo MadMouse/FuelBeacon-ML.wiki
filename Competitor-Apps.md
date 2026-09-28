@@ -16,3 +16,7 @@
 |Gaspy|crowd sourced, has a reward system for giving data|"two glaring problems, advert size and nature, in order to post a review of a station you have to be in close proximity", "can no longer trust this app as prices can be manipulated by petrol station and others"|"app does not seem to load anymore", "opening in google maps seems to be broken", "just hangs up while trying to find stations near me, widened the search area and still the same"|
 |PumpSaver|live prices updated every 30 minutes|no reviews|no negative reviews|
 |Cheap Fuel Near Me|help you decide whether to fill now or wait|"price at station is twice what app says", "never up to date pricing, app is slow takes 5 minutes to work", "cancel ads every 5 seconds and poor map scrolling", "map is glitchy and doesn't even work half the time", "couldn't find a single station in an entire city", "prices are 20-30p off"|"utterly confusing, got a load of indecipherable codes but no petrol prices, doesn't get close to what it should be doing and finding out petrol prices"|
+|UK Petrol Prices|open source|N/A not on play store|"seems to be 4 months out of date", "at least 24 hours out of date", "poor, not updated"|
+|Cheap Petrol UK|uses historical data to try and forecast short term price movements|N/A not on play store|no reviews|
+|Pennr: Petrol Prices UK Map|naming and shaming list of most expensive petrol stations?|N/A not no play store|no negative reviews|
+|||||
