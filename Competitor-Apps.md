@@ -19,4 +19,7 @@
 |UK Petrol Prices|open source|N/A not on play store|"seems to be 4 months out of date", "at least 24 hours out of date", "poor, not updated"|
 |Cheap Petrol UK|uses historical data to try and forecast short term price movements|N/A not on play store|no reviews|
 |Pennr: Petrol Prices UK Map|naming and shaming list of most expensive petrol stations?|N/A not no play store|no negative reviews|
-|||||
+|FuelPrice||N/A not on play store|"I pass 4 filling stations, none appear in this app", "searched local area and found the cheapest fuel station listed, only problem is that it doesn't exist", "this is about 24 hours off"|
+|Cheap Fuel UK||N/A not on play store|"cannot see anywhere where you at least filter/sort to your nearest station, and no option to add stations that do not show up"|
+|Petrol Price UK Fuel Watcher|get notified when prices drop at saved stations|N/A not on play store|no reviews with comments|
+|FuelPal|banner to notify when prices have gone 'stale', week old|"incomplete data set, inaccurate prices, major oil companies missing", "near impossible to locate your position on map, no marker, cannot drive to selected station without external gps app, no quick routing", "does not show actual price even after saying it was updated"|"inaccurate data", "change to diesel and no stations come up", "not all fuel stations are in it", "last update was a year ago for local station", "pop ups getting in way", "app never remembers my fuel type"|
