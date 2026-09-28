@@ -11,7 +11,7 @@
 |Option to get updates|N|Y|Y|switch toggle on/off|
 |Option to change email/password|N|Y|N||
 |Profile info|N|tells you the email used|just says "signed in with apple"|Android logged in with google account, IOS logged in with apple account|
-|UI|images are taken from android UI|<img width="1080" height="2376" alt="Android" src="https://github.com/user-attachments/assets/727a4ccd-b412-406e-8bb0-080093578138" />|<img width="3072" height="4096" alt="IOS" src="https://github.com/user-attachments/assets/f58915c8-8cc8-4432-8c3d-3f081a678045" />|inconsistencies between the symbols used|
+|UI|images are taken from android UI|<img width="46" height="203" alt="Screenshot 2026-09-28 at 11 03 07" src="https://github.com/user-attachments/assets/86c22fbe-f2cf-44a5-b485-d0a6b03c5cb2" />|<img width="65" height="178" alt="Screenshot 2026-09-28 at 11 02 56" src="https://github.com/user-attachments/assets/135f8e84-3afc-4e86-8871-eac79b943f86" />|inconsistencies between the symbols used|
 |Price reporting|N|N|Y||
 |Ease of use|Y, its fine just not actually much on site|Y, much better than the other app|N||
 |Smart tools|N|Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - has touch response but nothing opens |Y*, pump-perfect planning, wallet-friendly routes, share costs, declutter your trunk, pump it right, gear up wisely - not actually interactive, no touch response||
