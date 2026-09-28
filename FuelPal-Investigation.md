@@ -11,6 +11,7 @@
 |Price reporting|N||Y|
 |Ease of use|N*||N|
 |Automated vehicle search|N||N|
+|Choose fuel type|N||Y, does not check if is the correct fuel type for car make/model|
 |Vehicle reg|N||N*|
 |Add vehicle manually|N||Y*|
 |Free version details|||unlimited station searches, 1 route plan, 2 saved stations, 1 saved vehicle, 1 saved route, no plan return route, no route updates, no tank and trip costs, ads|
