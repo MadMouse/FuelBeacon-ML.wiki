@@ -7,9 +7,9 @@
 |Fuel Finder UK [https://www.fuel-finder.uk/]| - Fuel price finding service|
 |PetrolPrices [https://www.petrolprices.com/]|- UK news about fuel|
 ||- Guides and Tips [price of fuel, what are the fuels, what to do in the case of a breakdown/misfueling]|
-|MoneyHelper|- Fuel price finding service|
+|MoneyHelper [https://www.moneyhelper.org.uk/en/everyday-money/budgeting/petrol-price-finder]|- Fuel price finding service|
 ||- Tips on cutting down on fuel prices|
-|RAC|- Average UK fuel prices split up by fuel type and brand|
+|RAC [https://www.rac.co.uk/drive/advice/fuel-watch/]|- Average UK fuel prices split up by fuel type and brand|
 ||- How is the 2026 Iran affecting UK petrol and diesel prices?|
 ||- What makes up the price of fuel?||
 ||- How do I cut what I spend on fuel?|
@@ -22,7 +22,7 @@
 ||- How to save on fuel costs?|
 ||- What are premium fuels?|
 ||- EV charging point map|
-|MoneySuperMarket|- Fuel price finding service|
+|MoneySuperMarket [https://www.moneysupermarket.com/car-insurance/petrol-prices/]|- Fuel price finding service|
 ||- How can I save money on my car fuel?|
 ||- More car insurance guides [Top 10 driving hacks to save fuel, How do I calculate my fuel cost?]|
 |PetrolPrices [https://www.petrolprices.co.uk/]|- Fuel price finding service|
