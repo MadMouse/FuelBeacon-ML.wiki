@@ -1,12 +1,12 @@
 Accredited official statistics - Weekly road fuel prices [road fuel price statistics providing average UK retail 'pump' prices on a weekly basis]
 - unleaded petrol and unleaded diesel
-- Highlights - change in proce from previous week and year
+- Highlights - change in price from previous week and year
 - - Average UK pump prices with date published [only unleaded petrol and unleaded diesel]
 - - Shows change from previous week and year
 
 Collection - Fuel Finder
 - UK government service that brings together live retail fuel prices and forecourt information across the UK
-- - motor fuel traders - reporting duties [must submit proce updates within 30 minutes of change]
+- - motor fuel traders - reporting duties [must submit price updates within 30 minutes of change]
 - - authorised organisations to find and shared trusted open data [access trusted open data via downloads, subscriptions, or the API]
 - - - includes current fuel type, forecourt details, amenities, and time stamped updates
 - - report issues people see at forecourt [reporting discrepancy between the data and prices and other details at the forecourt e.g. incorrect price, fuel types, quantity, time/date]
