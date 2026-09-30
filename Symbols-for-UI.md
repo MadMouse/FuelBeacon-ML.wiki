@@ -7,6 +7,8 @@
 ||<img width="75" height="68" alt="Screenshot 2026-09-30 at 11 12 24" src="https://github.com/user-attachments/assets/3ca11e14-40ca-443c-bcb1-89a11750cb78" />|Airport Shuttle|
 |Filter|<img width="68" height="66" alt="Screenshot 2026-09-30 at 12 01 22" src="https://github.com/user-attachments/assets/69b81085-d082-4fcb-a7d0-431b5406844c" />|Filter Alt|
 |Radius|<img width="88" height="78" alt="Screenshot 2026-09-30 at 13 33 16" src="https://github.com/user-attachments/assets/5d612fc9-1f12-48ba-8043-4dc3ad71ae60" />|Radar|
+||<img width="82" height="65" alt="Screenshot 2026-09-30 at 13 49 10" src="https://github.com/user-attachments/assets/33735acf-bc28-40d1-9799-a9cea3cfdd29" />|Explore|
+||<img width="88" height="84" alt="Screenshot 2026-09-30 at 13 49 37" src="https://github.com/user-attachments/assets/a718ebc2-6d21-43db-a7d2-fcf7886769f9" />|Explore Nearby|
 |Search|<img width="69" height="66" alt="Screenshot 2026-09-30 at 11 13 26" src="https://github.com/user-attachments/assets/161f38d6-7dc8-4e36-b390-7fbfb2bb3118" />|Search|
 ||<img width="98" height="76" alt="Screenshot 2026-09-30 at 11 16 54" src="https://github.com/user-attachments/assets/40d1c436-a33f-4063-ac3c-dac08bac9300" />|Saved Search|
 ||<img width="74" height="75" alt="Screenshot 2026-09-30 at 11 17 59" src="https://github.com/user-attachments/assets/2b0404b2-a4e5-421a-81fa-dfd10ee828b0" />|Manage Search|
@@ -14,6 +16,8 @@
 ||<img width="83" height="69" alt="Screenshot 2026-09-30 at 11 15 18" src="https://github.com/user-attachments/assets/e3642ef9-e506-4dc5-bae0-6b5dcf02428c" />|EV Station|
 |Zoom|<img width="76" height="65" alt="Screenshot 2026-09-30 at 11 18 59" src="https://github.com/user-attachments/assets/90808ae5-d93a-43fc-a1e8-2e73a255a534" />|Zoom In|
 ||<img width="74" height="71" alt="Screenshot 2026-09-30 at 11 19 21" src="https://github.com/user-attachments/assets/a8f36aa7-760e-40b5-849d-383bf36868d0" />|Zoom Out|
+||<img width="70" height="69" alt="Screenshot 2026-09-30 at 13 51 00" src="https://github.com/user-attachments/assets/72814198-0d64-4ba4-a504-0211cbecf787" />|Zoom Out Map|
+||<img width="85" height="80" alt="Screenshot 2026-09-30 at 13 51 23" src="https://github.com/user-attachments/assets/e7946b0c-8729-4f88-a2c7-fabdc4fd1e3d" />|Zoom In Map|
 |SuperMarket|<img width="92" height="65" alt="Screenshot 2026-09-30 at 11 21 14" src="https://github.com/user-attachments/assets/4817dca6-1083-4b58-ad83-6232e88f1f98" />|Store|
 ||<img width="103" height="75" alt="Screenshot 2026-09-30 at 11 21 41" src="https://github.com/user-attachments/assets/36a0ff3a-0869-4f42-81ad-1fa04ab3b8ef" />|Shopping Cart|
 |Delete|<img width="80" height="80" alt="Screenshot 2026-09-30 at 13 18 32" src="https://github.com/user-attachments/assets/b4fe7a6e-5cfe-404a-b907-5b93fc8b6bc5" />|Delete|
