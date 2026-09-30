@@ -9,8 +9,6 @@
 ||<img width="98" height="76" alt="Screenshot 2026-09-30 at 11 16 54" src="https://github.com/user-attachments/assets/40d1c436-a33f-4063-ac3c-dac08bac9300" />|Saved Search|
 ||<img width="74" height="75" alt="Screenshot 2026-09-30 at 11 17 59" src="https://github.com/user-attachments/assets/2b0404b2-a4e5-421a-81fa-dfd10ee828b0" />|Manage Search|
 |Fuel Types|<img width="70" height="71" alt="Screenshot 2026-09-30 at 11 14 41" src="https://github.com/user-attachments/assets/cb4086d2-1b05-495b-99f1-96000e503f25" />|Local Gas Station|
-<img width="80" height="66" alt="Screenshot 2026-09-30 at 11 41 21" src="https://github.com/user-attachments/assets/6fc23463-81af-49cd-8399-e31a553e7680" />
-
 ||<img width="83" height="69" alt="Screenshot 2026-09-30 at 11 15 18" src="https://github.com/user-attachments/assets/e3642ef9-e506-4dc5-bae0-6b5dcf02428c" />|EV Station|
 |Zoom|<img width="76" height="65" alt="Screenshot 2026-09-30 at 11 18 59" src="https://github.com/user-attachments/assets/90808ae5-d93a-43fc-a1e8-2e73a255a534" />|Zoom In|
 ||<img width="74" height="71" alt="Screenshot 2026-09-30 at 11 19 21" src="https://github.com/user-attachments/assets/a8f36aa7-760e-40b5-849d-383bf36868d0" />|Zoom Out|
