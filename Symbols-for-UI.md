@@ -36,5 +36,6 @@
 ||<img width="84" height="72" alt="Screenshot 2026-09-30 at 11 40 04" src="https://github.com/user-attachments/assets/7b7d616b-e9f0-40b0-942c-9b5cd18c4a05" />|Shower|
 ||<img width="68" height="75" alt="Screenshot 2026-09-30 at 11 40 40" src="https://github.com/user-attachments/assets/6707ea9b-325b-4e42-ab43-d398940e5598" />|Restaurant|
 ||<img width="82" height="62" alt="Screenshot 2026-09-30 at 11 41 39" src="https://github.com/user-attachments/assets/f4980b1c-6515-4563-9c92-52cc2605f057" />|Local Cafe|
-||||
-
+||<img width="78" height="72" alt="Screenshot 2026-09-30 at 11 44 01" src="https://github.com/user-attachments/assets/89aefc40-a4dc-4838-a940-fb609e6f82a4" />|Water Drop|
+||<img width="67" height="59" alt="Screenshot 2026-09-30 at 11 44 49" src="https://github.com/user-attachments/assets/4833f617-3eab-4a47-aa5b-c63554efedff" />|Air|
+||<img width="74" height="75" alt="Screenshot 2026-09-30 at 11 45 25" src="https://github.com/user-attachments/assets/8a04cf6e-280a-43d8-97cb-8f34bc42da7c" />|Local Car Wash|
