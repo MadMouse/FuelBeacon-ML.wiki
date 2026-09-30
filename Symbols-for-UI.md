@@ -15,7 +15,7 @@
 ||<img width="74" height="71" alt="Screenshot 2026-09-30 at 11 19 21" src="https://github.com/user-attachments/assets/a8f36aa7-760e-40b5-849d-383bf36868d0" />|Zoom Out|
 |SuperMarket|<img width="92" height="65" alt="Screenshot 2026-09-30 at 11 21 14" src="https://github.com/user-attachments/assets/4817dca6-1083-4b58-ad83-6232e88f1f98" />|Store|
 ||<img width="103" height="75" alt="Screenshot 2026-09-30 at 11 21 41" src="https://github.com/user-attachments/assets/36a0ff3a-0869-4f42-81ad-1fa04ab3b8ef" />|Shopping Cart|
-|Delete|<img width="76" height="77" alt="Screenshot 2026-09-30 at 11 23 28" src="https://github.com/user-attachments/assets/ad0f4fd7-7419-4ce3-9c68-7cdef08bab16" />|Delete|
+|Delete|<img width="80" height="80" alt="Screenshot 2026-09-30 at 13 18 32" src="https://github.com/user-attachments/assets/b4fe7a6e-5cfe-404a-b907-5b93fc8b6bc5" />|Delete|
 ||<img width="77" height="65" alt="Screenshot 2026-09-30 at 11 24 12" src="https://github.com/user-attachments/assets/cff3b8da-dbf3-49d7-9705-4fb233addf46" />|Clear|
 |Add|<img width="67" height="69" alt="Screenshot 2026-09-30 at 11 25 17" src="https://github.com/user-attachments/assets/87e8c3cb-6c01-4446-8acd-801b5a4089ee" />|Add|
 |Favourites|<img width="88" height="78" alt="Screenshot 2026-09-30 at 11 26 41" src="https://github.com/user-attachments/assets/410ce2ba-94e3-4e01-a86f-4f8eb15fb075" />|Favorite|
@@ -26,6 +26,8 @@
 ||<img width="85" height="73" alt="Screenshot 2026-09-30 at 11 29 05" src="https://github.com/user-attachments/assets/77a5705f-cc0e-49eb-9ccb-c7c6072bb96f" />|Bookmark Border|
 |List|<img width="77" height="50" alt="Screenshot 2026-09-30 at 11 30 08" src="https://github.com/user-attachments/assets/b85d00a2-1238-4f33-b141-ac78e47d2d3f" />|List|
 ||<img width="58" height="68" alt="Screenshot 2026-09-30 at 11 30 45" src="https://github.com/user-attachments/assets/2c053135-c552-47cd-9c49-1d217b0e1ba4" />|Unfold More|
+||<img width="82" height="74" alt="Screenshot 2026-09-30 at 13 15 51" src="https://github.com/user-attachments/assets/398a2221-e528-485f-a1bb-423868449cd5" />|Arrow Up Alt|
+||<img width="85" height="75" alt="Screenshot 2026-09-30 at 13 16 36" src="https://github.com/user-attachments/assets/3b4371ca-fc83-4b04-9f1d-23d6f4686d90" />|Arrow Down Alt|
 |Refresh|<img width="83" height="68" alt="Screenshot 2026-09-30 at 11 31 42" src="https://github.com/user-attachments/assets/35209873-15e1-4b38-bc6d-ce9d566804a3" />|Refresh|
 |History|<img width="69" height="71" alt="Screenshot 2026-09-30 at 11 32 16" src="https://github.com/user-attachments/assets/bc72564f-5556-4da9-a838-0da4ed51b1b0" />|History|
 |Time [Open/Close/24Hr]|<img width="73" height="66" alt="Screenshot 2026-09-30 at 11 34 59" src="https://github.com/user-attachments/assets/fa470933-551a-41cd-be7c-8ca741e96d7f" />|Alarm On|
@@ -37,7 +39,7 @@
 ||<img width="84" height="72" alt="Screenshot 2026-09-30 at 11 40 04" src="https://github.com/user-attachments/assets/7b7d616b-e9f0-40b0-942c-9b5cd18c4a05" />|Shower|
 ||<img width="68" height="75" alt="Screenshot 2026-09-30 at 11 40 40" src="https://github.com/user-attachments/assets/6707ea9b-325b-4e42-ab43-d398940e5598" />|Restaurant|
 ||<img width="82" height="62" alt="Screenshot 2026-09-30 at 11 41 39" src="https://github.com/user-attachments/assets/f4980b1c-6515-4563-9c92-52cc2605f057" />|Local Cafe|
-||<img width="78" height="72" alt="Screenshot 2026-09-30 at 11 44 01" src="https://github.com/user-attachments/assets/89aefc40-a4dc-4838-a940-fb609e6f82a4" />|Water Drop|
+||<img width="75" height="76" alt="Screenshot 2026-09-30 at 13 14 34" src="https://github.com/user-attachments/assets/0f0a6ce0-843d-4c43-bcf6-df32f8798b63" />|Water Bottle|
 ||<img width="67" height="59" alt="Screenshot 2026-09-30 at 11 44 49" src="https://github.com/user-attachments/assets/4833f617-3eab-4a47-aa5b-c63554efedff" />|Air|
 ||<img width="74" height="75" alt="Screenshot 2026-09-30 at 11 45 25" src="https://github.com/user-attachments/assets/8a04cf6e-280a-43d8-97cb-8f34bc42da7c" />|Local Car Wash|
 ||<img width="76" height="69" alt="Screenshot 2026-09-30 at 11 51 27" src="https://github.com/user-attachments/assets/d68b1013-3fc3-4a50-b2a3-9a2753721dd7" />|Local Atm|
@@ -45,4 +47,5 @@
 |Possible AdBlue Package Symbol|<img width="94" height="69" alt="Screenshot 2026-09-30 at 11 54 22" src="https://github.com/user-attachments/assets/6b7778ac-8fd7-4576-9aff-4dcfa1a8c4ab" />|Compost|
 ||<img width="83" height="76" alt="Screenshot 2026-09-30 at 11 55 38" src="https://github.com/user-attachments/assets/bf95b0c4-2f34-4884-8304-2bcb85e38c52" />|Spa|
 ||<img width="105" height="78" alt="Screenshot 2026-09-30 at 11 59 37" src="https://github.com/user-attachments/assets/07ad40f0-c4d7-4b56-9955-51a2bf89cb36" />|Eco|
+||<img width="78" height="72" alt="Screenshot 2026-09-30 at 11 44 01" src="https://github.com/user-attachments/assets/89aefc40-a4dc-4838-a940-fb609e6f82a4" />|Water Drop|
 
