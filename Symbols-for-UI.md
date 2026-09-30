@@ -46,8 +46,9 @@
 ||<img width="74" height="75" alt="Screenshot 2026-09-30 at 11 45 25" src="https://github.com/user-attachments/assets/8a04cf6e-280a-43d8-97cb-8f34bc42da7c" />|Local Car Wash|
 ||<img width="76" height="69" alt="Screenshot 2026-09-30 at 11 51 27" src="https://github.com/user-attachments/assets/d68b1013-3fc3-4a50-b2a3-9a2753721dd7" />|Local Atm|
 ||<img width="64" height="76" alt="Screenshot 2026-09-30 at 11 52 21" src="https://github.com/user-attachments/assets/a903763b-ff1a-437d-b241-da7a532c6115" />|Local Laundry Service|
-|HVO / AdBlue Package|<img width="105" height="78" alt="Screenshot 2026-09-30 at 11 59 37" src="https://github.com/user-attachments/assets/07ad40f0-c4d7-4b56-9955-51a2bf89cb36" />|Eco|
-||<img width="78" height="72" alt="Screenshot 2026-09-30 at 11 44 01" src="https://github.com/user-attachments/assets/89aefc40-a4dc-4838-a940-fb609e6f82a4" />|Water Drop|
+|HVO|<img width="105" height="78" alt="Screenshot 2026-09-30 at 11 59 37" src="https://github.com/user-attachments/assets/07ad40f0-c4d7-4b56-9955-51a2bf89cb36" />|Eco|
+|AdBlue|<img width="78" height="72" alt="Screenshot 2026-09-30 at 11 44 01" src="https://github.com/user-attachments/assets/89aefc40-a4dc-4838-a940-fb609e6f82a4" />|Water Drop|
+|LPG|<img width="66" height="74" alt="Screenshot 2026-09-30 at 13 46 43" src="https://github.com/user-attachments/assets/0835e9d8-9f26-4226-9fd2-db048a471473" />|Propane Tank|
 |Motorway|<img width="64" height="70" alt="Screenshot 2026-09-30 at 13 22 37" src="https://github.com/user-attachments/assets/91e92c8c-74c3-44d0-a2ad-1c04d34d61fd" />|Road|
 ||<img width="95" height="73" alt="Screenshot 2026-09-30 at 13 31 29" src="https://github.com/user-attachments/assets/0cba65e8-f36a-47c3-a357-f610a7d1f7a1" />|Flyover|
 |Glasses|<img width="71" height="66" alt="Screenshot 2026-09-30 at 13 23 27" src="https://github.com/user-attachments/assets/2d5cda18-8565-4486-ab25-e97c0175f614" />|Eyeglasses 3|
