@@ -48,6 +48,7 @@
 |HVO / AdBlue Package|<img width="105" height="78" alt="Screenshot 2026-09-30 at 11 59 37" src="https://github.com/user-attachments/assets/07ad40f0-c4d7-4b56-9955-51a2bf89cb36" />|Eco|
 ||<img width="78" height="72" alt="Screenshot 2026-09-30 at 11 44 01" src="https://github.com/user-attachments/assets/89aefc40-a4dc-4838-a940-fb609e6f82a4" />|Water Drop|
 |Motorway|<img width="64" height="70" alt="Screenshot 2026-09-30 at 13 22 37" src="https://github.com/user-attachments/assets/91e92c8c-74c3-44d0-a2ad-1c04d34d61fd" />|Road|
+||<img width="95" height="73" alt="Screenshot 2026-09-30 at 13 31 29" src="https://github.com/user-attachments/assets/0cba65e8-f36a-47c3-a357-f610a7d1f7a1" />|Flyover|
 |Glasses|<img width="71" height="66" alt="Screenshot 2026-09-30 at 13 23 27" src="https://github.com/user-attachments/assets/2d5cda18-8565-4486-ab25-e97c0175f614" />|Eyeglasses 3|
 ||<img width="68" height="69" alt="Screenshot 2026-09-30 at 13 23 55" src="https://github.com/user-attachments/assets/a7e8a1f2-34cc-413d-a282-ee41bfb308e1" />|Eyeglasses 2|
 ||<img width="79" height="59" alt="Screenshot 2026-09-30 at 13 24 28" src="https://github.com/user-attachments/assets/00efb2c4-9575-4289-8cdc-9d07dda58419" />|Eyeglasses|
