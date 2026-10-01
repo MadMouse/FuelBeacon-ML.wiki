@@ -12,3 +12,8 @@ Retraining Qwen to consolidate fuel names (e.g previously giving regular and unl
 - fourth image has seperated the regular and unleaded/diesel again
 
 Changed prompt to add the two bits of the name together - is working a lot better but will struggle to read the names if image quality is too poor [pixelated/blurry] so working on method of looking at image and giving advice on how to improve quality
+
+<img width="1223" height="961" alt="Screenshot 2026-10-01 at 14 36 28" src="https://github.com/user-attachments/assets/4de98c54-2cca-4053-bf25-3131fae9f79a" />
+Working much better but need to give it a set JSON schema to return the data in
+
+
