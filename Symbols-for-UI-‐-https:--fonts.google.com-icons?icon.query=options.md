@@ -48,6 +48,8 @@
 ||<img width="76" height="71" alt="Screenshot 2026-09-30 at 11 37 20" src="https://github.com/user-attachments/assets/938f87f2-dba3-4a7d-910a-f51bd345e469" />|Schedule|
 ||<img width="71" height="73" alt="Screenshot 2026-09-30 at 11 37 46" src="https://github.com/user-attachments/assets/c8941629-aee5-43ad-84f9-019770b5a36a" />|History Toggle Off|
 ||<img width="80" height="72" alt="Screenshot 2026-09-30 at 11 38 48" src="https://github.com/user-attachments/assets/9d431784-6780-435d-9aa7-a7d7a1e228a7" />|Access Time Filled|
+||<img width="71" height="60" alt="Screenshot 2026-10-01 at 16 45 24" src="https://github.com/user-attachments/assets/257db574-1d1d-4c4f-a386-240a72be45f1" />|Garage Door|
+||<img width="69" height="71" alt="Screenshot 2026-10-01 at 16 45 51" src="https://github.com/user-attachments/assets/30f398c6-efb4-4528-a9bb-030664ff0455" />|Garage Door Open|
 |Amenities|<img width="66" height="74" alt="Screenshot 2026-09-30 at 11 39 40" src="https://github.com/user-attachments/assets/fcee8f95-4000-456a-897f-1019428379d7" />|Wc|
 ||<img width="84" height="72" alt="Screenshot 2026-09-30 at 11 40 04" src="https://github.com/user-attachments/assets/7b7d616b-e9f0-40b0-942c-9b5cd18c4a05" />|Shower|
 ||<img width="68" height="75" alt="Screenshot 2026-09-30 at 11 40 40" src="https://github.com/user-attachments/assets/6707ea9b-325b-4e42-ab43-d398940e5598" />|Restaurant|
