@@ -6,6 +6,7 @@ Conscience - embody/invoke guiding principles, tell them why we need their contr
 
 https://medium.com/open-working-reuse/10-key-points-for-effective-community-engagement-fe01f958d02
 Build trust - supportive response team, show them they make a difference, show we are using the legal data provided and if its inaccurate it is the petrol stations fault
+
 https://www.tractivity.co.uk/blog/effective-community-engagement-strategies
 Tell people what has happened to their feedback - if feedback is submitted and they do not hear anything then they are less likely to do it again
 
