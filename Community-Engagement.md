@@ -107,3 +107,17 @@ Step-by-step approach to improve engagement -
 - - Focussed discussions and group spaces
 - Measure and iterate
 - - Optimise based on engagement data
+
+What could the community do for us?
+- Provide images of petrol station prices to compare to those from the government data
+- - Non conformance - need to make a form for them to submit data instead of linking directly to government website
+- - - Forecourt name and address/postcode
+- - - Date/time the issue was noticed
+- - - What is wrong - e.g prices, facilities, opening times, accessibility, location details, temporary closures
+- - - Where you saw the information
+- - - Photo/screenshot - e.g receipt, pump, signage, app
+- Reporting closures, permanent or temporary
+- Reporting when a station is out of a fuel type so we do not market it as if there is stock
+- Reporting amenity changes
+
+Gaspy [competitor app] has a reward system for checking prices at the station but that has lead to people manipulating the data for the sake of rewards - point to think about before gamifying community engagement
