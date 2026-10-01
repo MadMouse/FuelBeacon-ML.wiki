@@ -6,8 +6,15 @@
 ||<img width="69" height="65" alt="Screenshot 2026-10-01 at 16 41 17" src="https://github.com/user-attachments/assets/5e80745c-51fe-4d82-a210-c69c25f1fea7" />|Release Alert|
 ||<img width="75" height="69" alt="Screenshot 2026-10-01 at 16 49 56" src="https://github.com/user-attachments/assets/ee64bdc8-c1f6-42f9-9f27-d18128c3dc70" />|Receipt|
 ||<img width="70" height="71" alt="Screenshot 2026-10-01 at 16 50 44" src="https://github.com/user-attachments/assets/2d74b852-cf59-4a57-bf6f-7e8ac5a07d7d" />|Receipt Long|
+||<img width="61" height="72" alt="Screenshot 2026-10-01 at 16 51 24" src="https://github.com/user-attachments/assets/93c60008-b1a0-4365-9250-e5791a313034" />|Upload|
+||<img width="72" height="72" alt="Screenshot 2026-10-01 at 16 51 55" src="https://github.com/user-attachments/assets/54c2e5d9-d199-431f-87e1-74a28fbc157b" />|Upload Photo Alternate|
+||<img width="89" height="68" alt="Screenshot 2026-10-01 at 16 52 57" src="https://github.com/user-attachments/assets/07f31f4f-5ab4-4a86-8746-e9e281dc4528" />|Photo Camera|
+||<img width="83" height="71" alt="Screenshot 2026-10-01 at 16 55 13" src="https://github.com/user-attachments/assets/33c57d07-dcb4-4b15-ac9b-31a600b21cf4" />|Edit Location Alt|
+||<img width="89" height="69" alt="Screenshot 2026-10-01 at 16 57 18" src="https://github.com/user-attachments/assets/36fd569f-2e06-462a-896a-e478e6a16196" />|Send|
+||<img width="82" height="67" alt="Screenshot 2026-10-01 at 16 57 49" src="https://github.com/user-attachments/assets/8f7faba3-1f6d-48a2-94f2-16d24249bbb3" />|Report|
 |Issue at Station|<img width="80" height="79" alt="Screenshot 2026-10-01 at 16 42 18" src="https://github.com/user-attachments/assets/fad85eba-191d-4cc5-87d2-85737aff8e81" />|Wrong Location|
 |Error w/ App|<img width="80" height="71" alt="Screenshot 2026-10-01 at 16 43 03" src="https://github.com/user-attachments/assets/9d4717db-e020-4eb5-a215-6358f37fb26d" />|Feedback|
+|Location|<img width="82" height="71" alt="Screenshot 2026-10-01 at 16 54 38" src="https://github.com/user-attachments/assets/8ddfa1e5-375b-41d0-8bdb-aea21c5b9acf" />|Location On|
 |Vehicle|<img width="78" height="64" alt="Screenshot 2026-09-30 at 11 09 05" src="https://github.com/user-attachments/assets/1ca267b2-b952-46fb-b0cf-75404e712f1b" />|Directions Car|
 ||<img width="82" height="71" alt="Screenshot 2026-09-30 at 11 10 32" src="https://github.com/user-attachments/assets/9e2281dd-b9eb-4788-87bc-ae08c9a893ef" />|Electric Car|
 ||<img width="77" height="75" alt="Screenshot 2026-09-30 at 11 11 28" src="https://github.com/user-attachments/assets/2113184d-fb15-42be-a103-38dc5d5d5c5e" />|Local Shipping|
