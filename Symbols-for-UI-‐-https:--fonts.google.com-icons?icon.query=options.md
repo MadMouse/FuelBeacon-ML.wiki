@@ -1,6 +1,11 @@
 |Topic|Symbol|Name|
 |---|---|---|
 |Home|<img width="82" height="76" alt="Screenshot 2026-10-01 at 16 16 31" src="https://github.com/user-attachments/assets/a3aad005-3403-4760-bdf1-1b43ea17e631" />|Home|
+|Non-conformance report|<img width="79" height="63" alt="Screenshot 2026-10-01 at 16 39 56" src="https://github.com/user-attachments/assets/9b6a6fc7-9f63-461d-85da-97a7218e6af9" />|Error|
+||<img width="97" height="77" alt="Screenshot 2026-10-01 at 16 40 26" src="https://github.com/user-attachments/assets/5b72d0f4-e599-4d87-b775-8d93b598ad7e" />|Warning|
+||<img width="69" height="65" alt="Screenshot 2026-10-01 at 16 41 17" src="https://github.com/user-attachments/assets/5e80745c-51fe-4d82-a210-c69c25f1fea7" />|Release Alert|
+|Issue at Station|<img width="80" height="79" alt="Screenshot 2026-10-01 at 16 42 18" src="https://github.com/user-attachments/assets/fad85eba-191d-4cc5-87d2-85737aff8e81" />|Wrong Location|
+|Error w/ App|<img width="80" height="71" alt="Screenshot 2026-10-01 at 16 43 03" src="https://github.com/user-attachments/assets/9d4717db-e020-4eb5-a215-6358f37fb26d" />|Feedback|
 |Vehicle|<img width="78" height="64" alt="Screenshot 2026-09-30 at 11 09 05" src="https://github.com/user-attachments/assets/1ca267b2-b952-46fb-b0cf-75404e712f1b" />|Directions Car|
 ||<img width="82" height="71" alt="Screenshot 2026-09-30 at 11 10 32" src="https://github.com/user-attachments/assets/9e2281dd-b9eb-4788-87bc-ae08c9a893ef" />|Electric Car|
 ||<img width="77" height="75" alt="Screenshot 2026-09-30 at 11 11 28" src="https://github.com/user-attachments/assets/2113184d-fb15-42be-a103-38dc5d5d5c5e" />|Local Shipping|
