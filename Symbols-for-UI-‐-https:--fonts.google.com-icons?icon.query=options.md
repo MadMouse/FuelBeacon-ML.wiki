@@ -4,6 +4,8 @@
 |Non-conformance report|<img width="79" height="63" alt="Screenshot 2026-10-01 at 16 39 56" src="https://github.com/user-attachments/assets/9b6a6fc7-9f63-461d-85da-97a7218e6af9" />|Error|
 ||<img width="97" height="77" alt="Screenshot 2026-10-01 at 16 40 26" src="https://github.com/user-attachments/assets/5b72d0f4-e599-4d87-b775-8d93b598ad7e" />|Warning|
 ||<img width="69" height="65" alt="Screenshot 2026-10-01 at 16 41 17" src="https://github.com/user-attachments/assets/5e80745c-51fe-4d82-a210-c69c25f1fea7" />|Release Alert|
+||<img width="75" height="69" alt="Screenshot 2026-10-01 at 16 49 56" src="https://github.com/user-attachments/assets/ee64bdc8-c1f6-42f9-9f27-d18128c3dc70" />|Receipt|
+||<img width="70" height="71" alt="Screenshot 2026-10-01 at 16 50 44" src="https://github.com/user-attachments/assets/2d74b852-cf59-4a57-bf6f-7e8ac5a07d7d" />|Receipt Long|
 |Issue at Station|<img width="80" height="79" alt="Screenshot 2026-10-01 at 16 42 18" src="https://github.com/user-attachments/assets/fad85eba-191d-4cc5-87d2-85737aff8e81" />|Wrong Location|
 |Error w/ App|<img width="80" height="71" alt="Screenshot 2026-10-01 at 16 43 03" src="https://github.com/user-attachments/assets/9d4717db-e020-4eb5-a215-6358f37fb26d" />|Feedback|
 |Vehicle|<img width="78" height="64" alt="Screenshot 2026-09-30 at 11 09 05" src="https://github.com/user-attachments/assets/1ca267b2-b952-46fb-b0cf-75404e712f1b" />|Directions Car|
@@ -60,6 +62,7 @@
 ||<img width="74" height="75" alt="Screenshot 2026-09-30 at 11 45 25" src="https://github.com/user-attachments/assets/8a04cf6e-280a-43d8-97cb-8f34bc42da7c" />|Local Car Wash|
 ||<img width="76" height="69" alt="Screenshot 2026-09-30 at 11 51 27" src="https://github.com/user-attachments/assets/d68b1013-3fc3-4a50-b2a3-9a2753721dd7" />|Local Atm|
 ||<img width="64" height="76" alt="Screenshot 2026-09-30 at 11 52 21" src="https://github.com/user-attachments/assets/a903763b-ff1a-437d-b241-da7a532c6115" />|Local Laundry Service|
+||<img width="102" height="65" alt="Screenshot 2026-10-01 at 16 49 07" src="https://github.com/user-attachments/assets/29dfbf73-c213-4cdc-a04b-9cda0a0f82b7" />|Local Convenience Store|
 |HVO|<img width="105" height="78" alt="Screenshot 2026-09-30 at 11 59 37" src="https://github.com/user-attachments/assets/07ad40f0-c4d7-4b56-9955-51a2bf89cb36" />|Eco|
 |AdBlue|<img width="78" height="72" alt="Screenshot 2026-09-30 at 11 44 01" src="https://github.com/user-attachments/assets/89aefc40-a4dc-4838-a940-fb609e6f82a4" />|Water Drop|
 |LPG|<img width="66" height="74" alt="Screenshot 2026-09-30 at 13 46 43" src="https://github.com/user-attachments/assets/0835e9d8-9f26-4226-9fd2-db048a471473" />|Propane Tank|
