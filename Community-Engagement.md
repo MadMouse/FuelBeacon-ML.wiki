@@ -121,3 +121,15 @@ What could the community do for us?
 - Reporting amenity changes
 
 Gaspy [competitor app] has a reward system for checking prices at the station but that has lead to people manipulating the data for the sake of rewards - point to think about before gamifying community engagement
+- People have complained about needing to be in close proximity to the station to report, worth thinking of what the maximum distance person would need to be from station before refusing submission because we want the data and the image will have metadata because I assume most people do not want to be on their phone constantly at the petrol station for a variety of reasons
+ 
+
+Adjacencies to FuelBeacon product-
+- Route planning - probably something to look at in the future and if we are going to perform calculations to work out fuel cost of the travel customers will need to put in more information
+- - Would require a car detail finding process which may not work [e.g in fuelpal competitor app on IOS] or may be inaccurate, or would all be manual data entry which lots of people have complained about in competitor apps
+- Non-conformance reports
+- Filter stations if customers have a specific fuel card - already implemented
+- Alternative fuels - already implemented
+- Price alerts
+- - Would need to decide if it is going to be local stations to the customer - location would need to be granted and I would not feel comfortable using a customers location data while they are not actively using the app
+- - Or if it is for saved stations which I think would be better and would reduce battery usage and privacy violations which people have complained about
