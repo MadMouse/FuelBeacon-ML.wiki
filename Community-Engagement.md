@@ -110,7 +110,7 @@ Step-by-step approach to improve engagement -
 
 What could the community do for us?
 - Provide images of petrol station prices to compare to those from the government data
-- - Non conformance - need to make a form for them to submit data instead of linking directly to government website
+- - Non conformance - need to make a form for them to submit data instead of linking directly to government website - means one of us will have to manually fill out the government form everytime
 - - - Forecourt name and address/postcode
 - - - Date/time the issue was noticed
 - - - What is wrong - e.g prices, facilities, opening times, accessibility, location details, temporary closures
