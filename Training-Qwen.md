@@ -16,4 +16,18 @@ Changed prompt to add the two bits of the name together - is working a lot bette
 <img width="1223" height="961" alt="Screenshot 2026-10-01 at 14 36 28" src="https://github.com/user-attachments/assets/4de98c54-2cca-4053-bf25-3131fae9f79a" />
 Working much better but need to give it a set JSON schema to return the data in
 
+New prompt =  "text": """Extract all fuel items from the provided image into a JSON object.
+
+### RULES:
+1. Combine multi-line text labels into a single string (e.g., if 'regular' is on top of 'unleaded', output 'regular unleaded'). Ignore words like 'Litre'.
+2. Prices MUST be formatted as a floating-point number in standard xxx.x format with 1 decimal place (e.g., 169.9, 179.9, 191.9).
+3. Do NOT omit digits. 7-segment LED displays often have thin digits (like '1').
+
+### EXPECTED OUTPUT FORMAT:
+{
+  "fuels": [
+    {"name": "Fuel Name Here", "price": 123.4}
+  ]
+}"""
+
 
