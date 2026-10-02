@@ -11,6 +11,9 @@ Qwen
 - Works just needs training and that is taking an extortionate amount of time need to look into a way of reducing that time 
 - - Stronger CPU?
 
+NoteGPT
+- Requires money
+
 Gpt
 - Does not work requires money
 
