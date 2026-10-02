@@ -7,6 +7,10 @@ Gemini
 - Works just expensive need to look at a way of reducing cost
 - - Possibly take out the metadata extraction as pure python can do that and we do not need the location validated as that will be performed by other code [Leslie]
 
+Qwen
+- Works just needs training and that is taking an extortionate amount of time need to look into a way of reducing that time 
+- - Stronger CPU?
+
 Gpt
 - Does not work requires money
 
