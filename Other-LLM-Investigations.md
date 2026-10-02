@@ -25,3 +25,9 @@ Ollama
 
 Nemotron
 - Does not work
+
+MoonDream
+- 
+
+SmollDocling
+- 
