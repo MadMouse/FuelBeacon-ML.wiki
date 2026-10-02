@@ -31,3 +31,6 @@ MoonDream
 
 SmollDocling
 - Needs something like qwen to actually return the values that are there, does not work
+
+GraniteDocling
+- Same issues as SmolDocling
