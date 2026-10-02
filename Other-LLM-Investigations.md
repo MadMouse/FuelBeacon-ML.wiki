@@ -30,4 +30,4 @@ MoonDream
 - Setup is genuinely harrowing and does not work
 
 SmollDocling
-- 
+- Needs something like qwen to actually return the values that are there, does not work
