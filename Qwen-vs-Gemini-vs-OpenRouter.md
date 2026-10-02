@@ -5,3 +5,4 @@
 |Timed processing speed||||
 |Price|Free|~4p per photo|Free|
 |Accuracy|Accurate|Accurate|Semi-accurate, some images need to be processed multiple times and if the decimal points are too small it will not work|
+|Number of submission tokens|Unlimited, runs on local host|Unlimited so long as we pay for them|For free version limited to 16 a day|
