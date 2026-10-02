@@ -35,3 +35,4 @@ Does not really like to work on jpegs - would need to export all images as png f
 
 Performing further training this time with a sample size of 20 using a mix of regular unleaded/diesel and just unleaded/diesel and one including autogas, not sure if because this is only in form XX.X if it will cause issues but will report back when training is finished
 - Apparently its going to take multiple hours to train so will report back tomorrow if it is completed
+- Still running over 10 hours later, will need to find a faster way or put on a more powerful machine
