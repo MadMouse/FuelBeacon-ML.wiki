@@ -27,7 +27,7 @@ Nemotron
 - Does not work
 
 MoonDream
-- 
+- Setup is genuinely harrowing
 
 SmollDocling
 - 
