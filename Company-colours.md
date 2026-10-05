@@ -28,16 +28,25 @@
 |||White - Background|#FFFFFF|
 ||Harvest Energy|Blue - Text|#017BC2|
 |||White - Background|#FFFFFF|
-||Murco|||
-||Total Petrol|||
-||Applegreen|||
-||Maxol|||
-||Valero|||
-||EG|||
-||Solo|||
+||Murco|White - Text|#FFFFFF|
+|||Red - Background|#E61B3A|
+||Total Petrol|Red - Text|#FF0000|
+|||White - Background|#FFFFFF|
+||Applegreen|Green - Text|#55722C|
+|||White - Background|#FFFFFF|
+||Maxol|White - Text|#FFFFFF|
+|||Blue - Background|#0063A5|
+||Valero|Blue - Text|#0063A5|
+|||White - Background|#FFFFFF|
+||EG|Green - Text|#8DC63F|
+|||White - Background|#FFFFFF|
+||Solo|White - Text|#FFFFFF|
+|||Green - Background|#07A164|
 ||Pace|||
-||Circle K|||
-||GO|||
+||Circle K|White - Text|#FFFFFF|
+|||Red - Background|#CF2A0E|
+||GO|Red - Text|#EA443C|
+|||White - Background|#FFFFFF|
 ||Welcome Break|||
 ||Spar|||
 ||Nicholl|||
