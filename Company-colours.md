@@ -42,7 +42,8 @@
 |||White - Background|#FFFFFF|
 ||Solo|White - Text|#FFFFFF|
 |||Green - Background|#07A164|
-||Pace|||
+||Pace|Blue - Text|#353151|
+|||White - Background|#FFFFFF|
 ||Circle K|White - Text|#FFFFFF|
 |||Red - Background|#CF2A0E|
 ||GO|Red - Text|#EA443C|
