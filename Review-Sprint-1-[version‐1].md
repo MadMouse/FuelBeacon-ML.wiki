@@ -21,3 +21,4 @@
 |Website|Have changed from gold to silver and it has kept the HVO only search and removing all filters does not show the rest of the stations|On Map|Y, reloading page fixed||
 |Website|Can no longer click and move around country is now rotating the map, and cannot select new region|On map|Y, reloading page fixed||
 |Website|If you change search radius while having location selected it does not apply the radius change you have to choose location again|On map|Y||
+|Website|Not showing all stations in the region, page refresh will add the others on|On map|Y||
