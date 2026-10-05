@@ -18,3 +18,4 @@
 |Website|Extremely overcrowded when showing all in 30 mile radius e.g london shows ~ 1000 stations|On map|Y<img width="213" height="208" alt="Screenshot 2026-10-05 at 13 59 43" src="https://github.com/user-attachments/assets/2b354e11-d79e-4b82-8dc1-3ed213c4b75a" />||
 |Website|When guest user still offers logout option|My account|Y||
 |Website|Saving filters from other accounts at the moment|General|Y||
+|Website|Have changed from gold to silver and it has kept the HVO only search and removing all filters does not show the rest of the stations|On Map|Y||
