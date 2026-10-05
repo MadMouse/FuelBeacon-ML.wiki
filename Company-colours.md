@@ -47,9 +47,12 @@
 |||Red - Background|#CF2A0E|
 ||GO|Red - Text|#EA443C|
 |||White - Background|#FFFFFF|
-||Welcome Break|||
-||Spar|||
-||Nicholl|||
+||Welcome Break|Green - Text|#EA443C|
+|||Grey - Background|#282A2B|
+||Spar|White - Text|#FFFFFF|
+|||Red - Background|#EC1B24|
+||Nicholl|White - Text|#FFFFFF|
+|||Orange - Background|#EF362E|
 ||Total Energies|||
 ||Emo|||
 ||Total Harvest Energy|||
