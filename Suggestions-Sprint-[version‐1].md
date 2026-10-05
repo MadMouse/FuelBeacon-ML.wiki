@@ -4,3 +4,4 @@
 |Way of showing what petrol station is the cheapest|James|Map|
 |Method of getting out of the list version of the map, click on map works but an X might be helpful|James|Nearby forecourts list|
 |Make the location pin transparent|James|On map|
+|On vehicle profiles there are two buttons to add a car probably only need one|James|On map|
