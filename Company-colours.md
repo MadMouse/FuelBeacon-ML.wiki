@@ -26,7 +26,8 @@
 |||Yellow - Background|#FDC300|
 ||Essar Oil|Black - Text|#000000|
 |||White - Background|#FFFFFF|
-||Harvest Energy|||
+||Harvest Energy|Blue - Text|#017BC2|
+|||White - Background|#FFFFFF|
 ||Murco|||
 ||Total Petrol|||
 ||Applegreen|||
