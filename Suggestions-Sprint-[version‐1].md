@@ -10,3 +10,4 @@
 |Too overcrowded when 30 mile radius and zoomed out, possibly make to pins until they zoom in or reduce default radius|James|On map|
 |Method of flagging stations/prices|James|On map, think this is being developed|
 |Warning that distances are as the bird flies not by road|James|On map|
+|Show proposed radius before selection|James|On map|
