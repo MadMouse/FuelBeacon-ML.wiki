@@ -1,3 +1,6 @@
 |Application|Issue|Where is the Issue?|James Reviews|Ian Reviews|
 |---|---|---|---|---|
 |Website|When pin not selected and radius is defined it stays at 30 miles|On map|Y||
+|Website|When pin not selected radius will move with mouse|On map|Y||
+|Website|Possible issue with pay at pump amenity, would not show any forecourt's when selected|On map|Y||
+|Website|When zooming in and out of the map it does not keep chosen location as the centre|On map|Y||
