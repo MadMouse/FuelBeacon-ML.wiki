@@ -11,4 +11,5 @@
 |Website|When choosing new search location it zooms the map out|On map|Y||
 |Website|Hard to choose new location when all the forecourts in 30 miles are shown, often just selects a station|On map|Y||
 |Website|Little arrows from the prices to show location are hard to see, even harder if in green [probably from the company colours], worth changing all to black or make it so that the rectangle with price has a little v included in design instead of separate arrow|On map|Y <img width="114" height="88" alt="Screenshot 2026-10-05 at 13 03 53" src="https://github.com/user-attachments/assets/bc7c0c95-a1a3-441b-84c2-0e54dd14ca93" />||
+|Website|Method of highlighting the fuels searched for on the forecourt data, diesel being different colours makes it look like those are the ones searched for but am testing a purely unleaded search|On map|Y||
 
