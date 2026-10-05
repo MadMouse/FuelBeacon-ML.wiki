@@ -5,3 +5,4 @@
 |Website|Possible issue with pay at pump amenity, would not show any forecourt's when selected|On map|Y||
 |Website|When zooming in and out of the map it does not keep chosen location as the centre|On map|Y||
 |Website|When using a diesel car search still shows the unleaded prices on the map|On map|Y||
+|Website|Profile and vehicle profile can have conflicting fuel types, not sure how this will impact the searching ability as it will be filtering for two different fuels|On map|Y||
