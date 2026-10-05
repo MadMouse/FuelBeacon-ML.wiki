@@ -11,3 +11,4 @@
 |Method of flagging stations/prices|James|On map, think this is being developed|
 |Warning that distances are as the bird flies not by road|James|On map|
 |Show proposed radius before selection|James|On map|
+|Way to filter to just show favourites|James|Nearby forecourts list|
