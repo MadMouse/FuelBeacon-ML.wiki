@@ -6,3 +6,4 @@
 |Website|When zooming in and out of the map it does not keep chosen location as the centre|On map|Y||
 |Website|When using a diesel car search still shows the unleaded prices on the map|On map|Y||
 |Website|Profile and vehicle profile can have conflicting fuel types, not sure how this will impact the searching ability as it will be filtering for two different fuels|On map|Y||
+|Website|When clicking on forecourt pin gives geohash? not sure if they will need this|On map|Y||
