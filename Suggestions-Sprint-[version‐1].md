@@ -12,3 +12,4 @@
 |Warning that distances are as the bird flies not by road|James|On map|
 |Show proposed radius before selection|James|On map|
 |Way to filter to just show favourites|James|Nearby forecourts list|
+|Remove saved search profile and purchase log|James|My account|
