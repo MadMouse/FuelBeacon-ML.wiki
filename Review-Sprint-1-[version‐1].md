@@ -24,3 +24,4 @@
 |Website|Not showing all stations in the region, page refresh will add the others on|On map|Y||
 |Website|No hover description of the vehicle details section but one for everything else [minus forecourts button]|On map view|Y||
 |Website|Showing phone number, not necessary|On map and Nearby forecourts list|Y||
+|Website|Not showing favourites on the manage profiles section so where are favourited stations being saved to|On manage profiles|Y||
