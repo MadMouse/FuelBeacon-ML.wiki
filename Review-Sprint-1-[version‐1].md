@@ -25,3 +25,4 @@
 |Website|No hover description of the vehicle details section but one for everything else [minus forecourts button]|On map view|Y||
 |Website|Showing phone number, not necessary|On map and Nearby forecourts list|Y||
 |Website|Not showing favourites on the manage profiles section so where are favourited stations being saved to|On manage profiles|Y||
+|Website|Still not showing all stations, but the one it is showing in the IOW does not say a price just 'Gulf'|On map|Y<img width="72" height="65" alt="Screenshot 2026-10-05 at 14 42 49" src="https://github.com/user-attachments/assets/3da728a8-3a8f-4749-8e1d-5ea247d4e6ce" />||
