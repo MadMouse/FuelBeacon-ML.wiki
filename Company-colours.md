@@ -1,8 +1,12 @@
 ||Brand|Logo Colours|Colour Hex-code|
 |---|---|---|---|
-|Supermarket Fuel Brands|ASDA|||
-||Tesco|||
-||Sainsburys|||
+|Supermarket Fuel Brands|ASDA|Green - Text|#68A51C|
+|||White - Background|#FFFFFF|
+||Tesco|Red - Text|#EE1C2E|
+|||Blue - Decoration|#00539F|
+|||White - Background|#FFFFFF|
+||Sainsburys|Orange - Text|#F47320|
+|||White - Background|#FFFFFF|
 ||Morrisons|||
 ||Co-op|||
 ||Costco|||
