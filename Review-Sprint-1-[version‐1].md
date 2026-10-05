@@ -10,3 +10,4 @@
 |Website|When zooming in and out of chosen region the radius changes and some forecourts show up and disappear|On map|Y||
 |Website|When choosing new search location it zooms the map out|On map|Y||
 |Website|Hard to choose new location when all the forecourts in 30 miles are shown, often just selects a station|On map|Y||
+|Website|Little arrows from the prices to show location are hard to see, even harder if in green [probably from the company colours], worth changing all to black or make it so that the rectangle with price has a little v included in design instead of separate arrow|On map|Y||
