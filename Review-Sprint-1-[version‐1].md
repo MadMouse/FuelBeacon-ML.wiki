@@ -15,3 +15,4 @@
 |Website|When two stations near each other the price of one blocks the other|On map|Y<img width="126" height="82" alt="Screenshot 2026-10-05 at 13 48 05" src="https://github.com/user-attachments/assets/cd6b4ad1-548b-49ae-8291-f70fc7746939" />||
 |Website|No searching for electric charging - cannot set as vehicle fuel|On add vehicle|Y||
 |Website|Nothing shows when just EV Charging selected|Profile settings/Map|Y||
+|Website|Extremely overcrowded when showing all in 30 mile radius e.g london shows ~ 1000 stations|On map|Y||
