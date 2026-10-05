@@ -22,3 +22,4 @@
 |Website|Can no longer click and move around country is now rotating the map, and cannot select new region|On map|Y, reloading page fixed||
 |Website|If you change search radius while having location selected it does not apply the radius change you have to choose location again|On map|Y||
 |Website|Not showing all stations in the region, page refresh will add the others on|On map|Y||
+|Website|No hover description of the vehicle details section but one for everything else [minus forecourts button|On map view|Y||
