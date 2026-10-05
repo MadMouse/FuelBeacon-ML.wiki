@@ -30,7 +30,7 @@
 |||White - Background|#FFFFFF|
 ||Murco|White - Text|#FFFFFF|
 |||Red - Background|#E61B3A|
-||Total Petrol|Red - Text|#FF0000|
+||Total Energies|Red - Text|#FF0000|
 |||White - Background|#FFFFFF|
 ||Applegreen|Green - Text|#55722C|
 |||White - Background|#FFFFFF|
@@ -53,7 +53,9 @@
 |||Red - Background|#EC1B24|
 ||Nicholl|White - Text|#FFFFFF|
 |||Orange - Background|#EF362E|
-||Total Energies|||
-||Emo|||
-||Total Harvest Energy|||
-||Morgan Fuels|||
+||Total Petrol|Red - Text|#EE1A3C|
+|||White - Background|#FFFFFF|
+||Emo|White - Text|#FFFFFF|
+|||Blue - Background|#EE1A3C|
+||Morgan Fuels|White - Text|#FFFFFF|
+|||Blue - Background|#353151|
