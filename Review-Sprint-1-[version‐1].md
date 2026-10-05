@@ -9,3 +9,4 @@
 |Website|When clicking on forecourt pin gives geohash? not sure if they will need this|On map|Y||
 |Website|When zooming in and out of chosen region the radius changes and some forecourts show up and disappear|On map|Y||
 |Website|When choosing new search location it zooms the map out|On map|Y||
+|Website|Hard to choose new location when all the forecourts in 30 miles are shown, often just selects a station|On map|Y||
