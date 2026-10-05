@@ -1,4 +1,4 @@
-||Brand|Colours|Colour Hex-code|
+||Brand|Logo Colours|Colour Hex-code|
 |---|---|---|---|
 |Supermarket Fuel Brands|ASDA|||
 ||Tesco|||
