@@ -8,3 +8,4 @@
 |Possible merging of the profile and car profile section|James|On map|
 |Move features to the left panel on the website version to reduce clutter on map|James|On map|
 |Too overcrowded when 30 mile radius and zoomed out, possibly make to pins until they zoom in or reduce default radius|James|On map|
+|Method of flagging stations/prices|James|On map, think this is being developed|
