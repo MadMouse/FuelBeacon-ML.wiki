@@ -57,6 +57,6 @@
 ||Total Petrol|Red - Text|#EE1A3C|
 |||White - Background|#FFFFFF|
 ||Emo|White - Text|#FFFFFF|
-|||Blue - Background|#EE1A3C|
+|||Blue - Background|#1E3E71|
 ||Morgan Fuels|White - Text|#FFFFFF|
 |||Blue - Background|#353151|
