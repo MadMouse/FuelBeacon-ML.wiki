@@ -48,7 +48,7 @@
 |||Red - Background|#CF2A0E|
 ||GO|Red - Text|#EA443C|
 |||White - Background|#FFFFFF|
-||Welcome Break|Green - Text|#EA443C|
+||Welcome Break|Green - Text|#7AB629|
 |||Grey - Background|#282A2B|
 ||Spar|White - Text|#FFFFFF|
 |||Red - Background|#EC1B24|
